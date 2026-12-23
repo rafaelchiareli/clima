@@ -1,0 +1,6 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.clima" path="/org/gnome/shell/extensions/clima/">
+    <key name="location" type="(sdd)"><default>('São Paulo', -23.5505, -46.6333)</default></key>
+    <key name="snapshot" type="s"><default>''</default></key>
+  </schema>
+</schemalist>

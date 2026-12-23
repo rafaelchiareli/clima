@@ -1,0 +1,8 @@
+{
+  "uuid": "clima@rafaelchiareli",
+  "name": "Clima",
+  "description": "Temperatura e previsão por hora com dados do Open-Meteo",
+  "version": 3,
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.clima"
+}
